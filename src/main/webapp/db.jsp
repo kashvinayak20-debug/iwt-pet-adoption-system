@@ -11,7 +11,7 @@
 		String driverName="org.postgresql.Driver";
 		String url="jdbc:postgresql://localhost:5432/pet_db";
 		String username="postgres";
-		String password="Disha@2005";
+		String password = "YOUR_DB_PASSWORD";
 		Connection conn=null;
 		try {
 			Class.forName(driverName);
